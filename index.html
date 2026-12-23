@@ -1,0 +1,82 @@
+---
+layout: default
+home: true
+---
+<section class="hero">
+  <div class="hero-text">
+    <h1>Hi, I'm Dani.<br>I build apps and I draw.</h1>
+    <p>I work as an iOS engineer in Madrid. This is where I keep my apps, my drawings and my Procreate brushes.</p>
+    <div class="buttons">
+      <a class="button red" href="#apps">See the apps</a>
+      <a class="button outline" href="#drawings">See the drawings</a>
+    </div>
+  </div>
+  <img src="{{ '/img/lighthouse.jpg' | relative_url }}" width="996" height="707" alt="Marker sketch of a lighthouse with a red roof on a rocky coast">
+</section>
+
+<section id="apps" class="band ochre">
+  <svg class="edge" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 60V34l70-5 90 6 130-15 110 7 140-16 160 13 120-10 170 14 130-18 120 9 100-12 100 8V60z"/></svg>
+  <div class="fill">
+    <div class="wrap">
+      <h2>Apps and games</h2>
+      <p class="lead">Small tools for painters, cooks, students and people who forget their phone on the charger.</p>
+      <ul class="apps">
+        {% for app in site.data.apps %}
+        <li>
+          <img src="{{ app.icon | relative_url }}" width="92" height="92" alt="" loading="lazy">
+          <div>
+            <h3>{{ app.name }}</h3>
+            <p>{{ app.text }}</p>
+            <p class="links">{% for link in app.links %}<a href="{{ link.url }}" aria-label="{{ app.name }}, {{ link.label }}">{{ link.label }}</a>{% endfor %}</p>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+  <svg class="edge bottom" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 0H1440V22l-120 10-90-8-160 18-110-12-150 14-140-16-130 12-170-14-120 16-110-10-140 12z"/></svg>
+</section>
+
+<section id="drawings" class="drawings wrap">
+  <h2>From my sketchbooks</h2>
+  <div class="gallery">
+    <a class="big" href="https://www.instagram.com/dlao_sketching/">
+      <img src="{{ '/img/old_town.jpg' | relative_url }}" width="514" height="390" alt="Ink and marker sketch of a seaside old town with a bell tower" loading="lazy">
+      <h3>Urban sketching</h3>
+      <p>Streets, coasts and rooftops in ink and marker. Follow <u>@dlao_sketching</u></p>
+    </a>
+    <a class="medium" href="https://www.instagram.com/dlao_draw/">
+      <img src="{{ '/img/draw.jpg' | relative_url }}" width="602" height="602" alt="Illustration of a deer standing in a pale winter field" loading="lazy">
+      <h3>Characters and illustration</h3>
+      <p>Animals and invented people. Follow <u>@dlao_draw</u></p>
+    </a>
+    <a class="small" href="https://www.redbubble.com/es/people/danilao/shop">
+      <img src="{{ '/img/shop.png' | relative_url }}" width="350" height="350" alt="Canvas print of a lighthouse sketch hanging on a wall" loading="lazy">
+      <h3>Prints</h3>
+      <p>Take one home from <u>Redbubble</u></p>
+    </a>
+  </div>
+</section>
+
+<section id="brushes" class="band sea">
+  <svg class="edge" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 60V34l70-5 90 6 130-15 110 7 140-16 160 13 120-10 170 14 130-18 120 9 100-12 100 8V60z"/></svg>
+  <div class="fill">
+    <div class="wrap brushes">
+      <div>
+        <h2>dlao Markers, brushes for Procreate</h2>
+        <p class="lead">A set of brushes that behave like real markers. Perfect for sketching and studies, like the lighthouse at the top.</p>
+        <a class="button ink" href="https://dlao.gumroad.com/l/pctmkrs">Get them on Gumroad</a>
+        <a class="more" href="https://dlao.gumroad.com/l/seasketch">Or follow the seaside sketch watercolor tutorial</a>
+      </div>
+      <svg role="img" aria-label="Overlapping marker strokes in white, roof red, ochre and grass green" viewBox="0 0 560 300" fill="none">
+        <path d="M24 52 520 34" stroke="#fff" stroke-width="46"/>
+        <path d="M40 108 450 98l-6 30L70 138" stroke="#e8623a" stroke-width="34" stroke-linejoin="bevel" opacity=".92"/>
+        <path d="M110 176 536 160" stroke="#e5b354" stroke-width="44" opacity=".95"/>
+        <path d="M30 226l350-12-8 32-308 10" stroke="#3f8f5b" stroke-width="34" stroke-linejoin="bevel" opacity=".9"/>
+        <path d="M330 60l16 202" stroke="#3b7f86" stroke-width="38" opacity=".55"/>
+        <path d="M54 64c60-30 80 14 130-10s60 18 116-8 74 20 120-6 60 12 84-2M400 236c14-34 22-34 20-4s12 22 22-4 18-22 16 4 14 18 24-6 16-14 18 4" stroke="#10191b" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+  <svg class="edge bottom" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 0H1440V22l-120 10-90-8-160 18-110-12-150 14-140-16-130 12-170-14-120 16-110-10-140 12z"/></svg>
+</section>

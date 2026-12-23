@@ -1,0 +1,47 @@
+# Apps shown on the home page, in this order.
+# To add one: put its icon in /img and copy a block. To remove one: delete its block.
+- name: Painter Values Check
+  icon: /img/pvc.png
+  text: See the lights and darks of any scene or painting through your camera.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/us/app/id1531149807
+
+- name: Battery Care Alarm
+  icon: /img/batteryCare.png
+  text: An alarm that rings when your battery reaches the level you choose.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/us/app/battery-care-alarm/id1510510179
+    - label: Google Play
+      url: https://play.google.com/store/apps/details?id=com.danilao.batterycarealarm
+
+- name: Recipe Sizer
+  icon: /img/recipe_sizer.png
+  text: Change the number of diners and the ingredients follow.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/us/app/id1633266293
+
+- name: "APrueba: Constitución"
+  icon: /img/aprueba_constitucion.png
+  text: Practice tests on the Spanish Constitution for official exams.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/es/app/aprueba-constituci%C3%B3n/id6468274298
+
+- name: Parallax Layers
+  icon: /img/parallax_layers.png
+  text: Stack your images in layers and tilt the device to move through them.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/us/app/parallax-layers/id1507546455
+    - label: Lite version
+      url: https://apps.apple.com/us/app/parallax-layers-lite/id1511759174
+
+- name: Run Mati Run
+  icon: /img/runmatirun.png
+  text: A pixel art infinite runner. Quite hard, you have been warned.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/us/app/run-mati-run/id1019198515
