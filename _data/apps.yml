@@ -28,6 +28,13 @@
     - label: App Store
       url: https://apps.apple.com/es/app/aprueba-constituci%C3%B3n/id6468274298
 
+- name: "APrueba: MIR"
+  icon: /img/aprueba_mir.png
+  text: Practice questions for the MIR, the Spanish medical residency exam.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/es/app/aprueba-mir/id6474095626
+
 - name: Parallax Layers
   icon: /img/parallax_layers.png
   text: Stack your images in layers and tilt the device to move through them.
