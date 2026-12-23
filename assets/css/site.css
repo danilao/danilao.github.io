@@ -62,7 +62,7 @@ h3 { font-size: 21px; font-weight: 700; line-height: 1.2; }
 .band .edge.bottom { height: 40px; margin: -1px 0 0; }
 .ochre { margin-top: 24px; }
 .ochre .wrap { padding-block: 36px 48px; }
-.sea .edge.bottom { background: linear-gradient(var(--sea) 4px, var(--red) 4px); }
+.sea .edge.bottom { margin-bottom: -1px; background: linear-gradient(var(--sea) 4px, var(--red) 4px); }
 
 /* Apps */
 .apps { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 36px 48px; }
