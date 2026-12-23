@@ -81,7 +81,6 @@ h3 { font-size: 21px; font-weight: 700; line-height: 1.2; }
 .gallery h3 { font-size: 24px; }
 .gallery .big { flex: 1.5 1 400px; }
 .gallery .medium { flex: 1 1 280px; }
-.gallery .small { flex: .8 1 220px; }
 
 /* Brushes */
 .brushes { display: flex; flex-wrap: wrap; align-items: center; gap: 40px 64px; padding-block: 36px 56px; }
