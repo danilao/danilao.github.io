@@ -1,5 +1,6 @@
 # Apps shown on the home page, in this order.
 # To add one: put its icon in /img and copy a block. To remove one: delete its block.
+# For an app that is not out yet, use "status" instead of "links". The icon can be added later.
 - name: Painter Values Check
   icon: /img/pvc.png
   text: See the lights and darks of any scene or painting through your camera.
@@ -43,3 +44,8 @@
       url: https://apps.apple.com/us/app/parallax-layers/id1507546455
     - label: Lite version
       url: https://apps.apple.com/us/app/parallax-layers-lite/id1511759174
+
+# On launch: replace "status" with a "links" block, like the apps above.
+- name: TrueSheet
+  text: Set the exact size of your photos and print them on one sheet, just as you see them.
+  status: Coming soon

@@ -69,6 +69,8 @@ h3 { font-size: 21px; font-weight: 700; line-height: 1.2; }
 .apps li { display: flex; gap: 18px; align-items: flex-start; }
 .apps li > div { min-width: 0; }
 .apps img { flex: none; width: 92px; height: 92px; border-radius: 21px; }
+.no-icon { flex: none; width: 92px; height: 92px; border: 2px dashed; border-radius: 21px; }
+.status { margin-top: 10px; font-weight: 700; }
 .apps h3 { margin-bottom: 5px; }
 .links { display: flex; flex-wrap: wrap; gap: 0 20px; font-weight: 500; }
 .links a { display: flex; align-items: center; min-height: 44px; }

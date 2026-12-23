@@ -23,11 +23,12 @@ home: true
       <ul class="apps">
         {% for app in site.data.apps %}
         <li>
-          <img src="{{ app.icon | relative_url }}" width="92" height="92" alt="" loading="lazy">
+          {% if app.icon %}<img src="{{ app.icon | relative_url }}" width="92" height="92" alt="" loading="lazy">{% else %}<span class="no-icon" aria-hidden="true"></span>{% endif %}
           <div>
             <h3>{{ app.name }}</h3>
             <p>{{ app.text }}</p>
-            <p class="links">{% for link in app.links %}<a href="{{ link.url }}" aria-label="{{ app.name }}, {{ link.label }}">{{ link.label }}</a>{% endfor %}</p>
+            {% if app.links %}<p class="links">{% for link in app.links %}<a href="{{ link.url }}" aria-label="{{ app.name }}, {{ link.label }}">{{ link.label }}</a>{% endfor %}</p>{% endif %}
+            {% if app.status %}<p class="status">{{ app.status }}</p>{% endif %}
           </div>
         </li>
         {% endfor %}
