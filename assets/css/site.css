@@ -45,7 +45,9 @@ h3 { font-size: 21px; font-weight: 700; line-height: 1.2; }
 .site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; padding-block: 24px; }
 .site-header nav, .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 28px; }
 .site-header a, .site-footer nav a { display: flex; align-items: center; min-height: 44px; font-weight: 500; }
-.site-header .brand { font-size: 24px; font-weight: 800; text-decoration: none; }
+.site-header .brand { gap: 12px; font-size: 24px; font-weight: 800; text-decoration: none; }
+
+.site-header .brand img { flex: none; margin-top: -8px; }
 
 /* Hero */
 .hero { display: flex; flex-wrap: wrap; align-items: center; max-width: 1360px; margin-inline: auto; padding-top: 8px; }
