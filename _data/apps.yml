@@ -1,0 +1,51 @@
+# Apps shown on the home page, in this order.
+# To add one: put its icon in /img and copy a block. To remove one: delete its block.
+# For an app that is not out yet, use "status" instead of "links". The icon can be added later.
+- name: Painter Values Check
+  icon: /img/pvc.png
+  text: See the lights and darks of any scene or painting through your camera.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/us/app/id1531149807
+
+- name: Battery Care Alarm
+  icon: /img/batteryCare.png
+  text: An alarm that rings when your battery reaches the level you choose.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/us/app/battery-care-alarm/id1510510179
+
+- name: Recipe Sizer
+  icon: /img/recipe_sizer.png
+  text: Change the number of diners and the ingredients follow.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/us/app/id1633266293
+
+- name: "APrueba: Constitución"
+  icon: /img/aprueba_constitucion.png
+  text: Practice tests on the Spanish Constitution for official exams.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/es/app/aprueba-constituci%C3%B3n/id6468274298
+
+- name: "APrueba: MIR"
+  icon: /img/aprueba_mir.png
+  text: Practice questions for the MIR, the Spanish medical residency exam.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/es/app/aprueba-mir/id6474095626
+
+- name: Parallax Layers
+  icon: /img/parallax_layers.png
+  text: Stack your images in layers and tilt the device to move through them.
+  links:
+    - label: App Store
+      url: https://apps.apple.com/us/app/parallax-layers/id1507546455
+    - label: Lite version
+      url: https://apps.apple.com/us/app/parallax-layers-lite/id1511759174
+
+# On launch: replace "status" with a "links" block, like the apps above.
+- name: TrueSheet
+  text: Set the exact size of your photos and print them on one sheet, just as you see them.
+  status: Coming soon

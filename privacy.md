@@ -4,7 +4,7 @@ layout: default
 
 # Privacy Policy
 
-Last updated: August 31, 2026
+Last updated: December 24, 2026
 
 This privacy policy explains how Dani Lao's pineappslab ("we", "us") handles information in the iOS apps we publish on the App Store. It applies to all of our apps; where something applies only to a specific app, we say so.
 
@@ -12,6 +12,8 @@ Two things are true of every app we publish:
 
 - **We do not have user accounts.** You never create an account, sign in, or give us a name, an email address or a password to use our apps.
 - **We do not run servers of our own.** We have no database of users. The information described below is processed by Apple and by Google (Firebase and AdMob) under their own privacy policies, and we only ever see it aggregated in their consoles.
+
+**TrueSheet** contains no analytics, crash reporting or advertising services. The sections about Firebase and AdMob do not apply to it.
 
 ## WHAT INFORMATION DO WE COLLECT?
 
@@ -29,6 +31,8 @@ When you use our apps, the following is collected automatically by the tools we 
 - **Crash reports.** If an app crashes, a report is generated with the state of the app at that moment (stack trace, device model, OS version) so we can fix the problem.
 - **Advertising identifiers.** In apps that show ads, an advertising identifier may be used to select and measure ads. See *Do our apps show ads?* below — this only happens with your explicit permission.
 
+**TrueSheet:** none. The app does not record how you use it, and does not send us or any third party usage events, crash reports or advertising identifiers.
+
 ### Information that stays on your device
 
 Most of what our apps handle never leaves your device.
@@ -36,6 +40,12 @@ Most of what our apps handle never leaves your device.
 In **Battery Care Alarm**, this includes your target battery level and settings, the battery readings used to estimate how long is left (discarded when the alarm is disarmed), whether the alarm is armed, and any alarm sound you import. Imported audio files are copied into the app's own folder on your device and are never uploaded anywhere.
 
 In **Painter Values Check**, this includes every image the app works with. Camera frames, photos you import, the grayscale and reduced-value versions the app calculates, and the colour palettes it extracts are all processed on your device and are never uploaded anywhere. The live camera preview is analysed frame by frame on the device and no frame is stored or transmitted. A result leaves the app only if you choose to share or save it yourself, through the standard iOS share sheet, and then it goes wherever you send it.
+
+**TrueSheet:** the images you add, your projects and your settings are stored on your device. The app keeps its own copy of each image, without the location or camera details of the original. If you use iCloud, your projects are also saved in your private iCloud storage, provided by Apple, so they appear on your other devices. We have no access to it.
+
+TrueSheet also keeps a count of the free prints you have used, in your device's Keychain and, if you use iCloud, in your iCloud storage. It is a single number, we never receive it, and it can remain after you uninstall the app.
+
+Your pages leave the app only when you print them, export them or share them. Printing uses Apple's AirPrint and sends the page to the printer you choose.
 
 Two details worth stating plainly:
 
@@ -49,6 +59,8 @@ Two details worth stating plainly:
 - To show ads in the free versions of our apps, and to measure whether those ads work.
 - To operate optional subscriptions, where an app offers them.
 - To answer you if you contact us.
+
+**TrueSheet** uses your images and projects only to show, save, print and export your pages.
 
 We do not use this information to build advertising profiles ourselves, and we do not use it to make automated decisions that produce legal effects for you.
 
@@ -72,6 +84,8 @@ If you hold an active ad-removing subscription, the app does not request ads at 
 
 Sharing an advertising identifier with Google for personalized advertising may be considered "sharing" for cross-context behavioral advertising under some laws, including the California Consumer Privacy Act as amended. We do not receive money for your data, and we do not sell it. You can stop that sharing at any time by turning off tracking for the app in Settings → Privacy & Security → Tracking, or by withdrawing consent in the app's privacy options.
 
+**TrueSheet** shows no ads and does not track you, in either the free or the full version.
+
 ## WILL YOUR INFORMATION BE SHARED WITH ANYONE? AND WITH WHOM?
 
 We do not sell your information and we do not share it with anyone other than the service providers that make our apps work:
@@ -86,19 +100,23 @@ We do not sell your information and we do not share it with anyone other than th
 
 Not every app uses every service. Painter Values Check uses Firebase Analytics, Firebase Crashlytics, AdMob and Apple's payment processing; it does not use Firebase Remote Config.
 
+**TrueSheet** uses only Apple services: the App Store for purchases and iCloud for syncing your projects.
+
 Each of them processes that information under its own privacy policy: [Google](https://policies.google.com/privacy) and [Apple](https://www.apple.com/legal/privacy/).
 
 We may also disclose information if we are legally required to do so.
 
 ## DO OUR APPS OFFER SUBSCRIPTIONS?
 
-Some of our apps offer optional auto-renewable subscriptions. This currently applies to **Battery Care Alarm** and **Painter Values Check**. In Painter Values Check the subscription is yearly and its only effect is to remove every ad from the app for a year.
+Some of our apps offer optional auto-renewable subscriptions. This currently applies to **Battery Care Alarm**, **Painter Values Check** and **TrueSheet**. In Painter Values Check the subscription is yearly and its only effect is to remove every ad from the app for a year.
 
 Payments are processed by Apple through your Apple Account. We never receive, see or store your payment details. The app only asks the App Store whether an active subscription exists, in order to unlock the paid features on your device.
 
 We collect anonymous usage statistics about the subscription flow — for example, that the subscription screen was shown, that a purchase was started, and whether it completed, was cancelled or failed. These statistics are aggregated, are not linked to your identity, and never include payment information.
 
 You can manage or cancel a subscription at any time in the Settings app of your device, under your Apple Account. Cancelling stops future renewals; it does not retroactively refund the current period.
+
+**TrueSheet** offers a full version, unlocked with a yearly subscription or a one-time purchase. Both can be shared with your family through Apple's Family Sharing. Apple handles the payment and we never see your payment details. The app asks the App Store whether you have an active purchase, and does not record statistics about it. You can cancel the subscription at any time in your Apple Account settings. The one-time purchase does not renew.
 
 ## WHAT PERMISSIONS DO OUR APPS REQUEST?
 
@@ -113,13 +131,17 @@ Our apps ask only for what they need, and each app asks for a different set. You
 
 **Painter Values Check** requests the camera, in order to measure the tonal values of what you point it at, and tracking, in order to show ads. Photos you import are chosen in the system photo picker, which hands the app only the picture you select and gives it no access to the rest of your library. The app asks for permission to add to your photo library only if you choose to save a result there from the share sheet. It does not request notifications, location, contacts or microphone access.
 
+**TrueSheet:** none for your photo library. You choose images with Apple's photo picker, from Files, or by dragging them in, and the app receives only the ones you choose. TrueSheet does not use the camera, notifications, location, contacts, microphone or tracking.
+
 ## HOW LONG DO WE KEEP YOUR INFORMATION?
 
 - **Usage events (Firebase Analytics):** user-level event data is retained for up to 14 months. Aggregated, non-identifying reports may be kept indefinitely.
 - **Crash reports (Firebase Crashlytics):** retained for 90 days.
 - **Advertising data (AdMob):** retained by Google according to its own policies.
 - **Support emails:** kept only as long as needed to resolve your query.
-- **Data on your device:** kept until you delete it in the app or uninstall the app. Uninstalling removes everything the app stored locally, including any sounds you imported and any images the app was working with.
+- **Data on your device:** kept until you delete it in the app or uninstall the app. Uninstalling removes everything the app stored locally, including any sounds you imported and any images the app was working with. The one exception is TrueSheet's count of free prints, which can remain.
+
+**TrueSheet:** we keep nothing. Your projects remain until you delete them. Uninstalling the app removes them from the device, but the copies in iCloud remain until you delete the projects, or the app's data in your iCloud settings.
 
 ## IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?
 
@@ -133,7 +155,7 @@ Because our apps have no accounts, we cannot identify you from our side — the 
 
 - **Withdraw advertising consent:** Settings → Privacy & Security → Tracking, and turn off the app's switch. In the EEA and UK you can also reopen the consent options from within the app.
 - **Reset your advertising identifier:** Settings → Privacy & Security → Tracking.
-- **Delete everything stored locally:** uninstall the app.
+- **Delete everything stored locally:** uninstall the app. In TrueSheet, the count of free prints can remain.
 - **Opt out of usage analytics:** stop using the app, or contact us at the address below and we will explain what is available for your case.
 
 If you are in the EEA or the UK, you also have the right to lodge a complaint with your local data protection authority. If you are a California resident, you have the rights granted by the CCPA/CPRA, including the right not to be discriminated against for exercising them.
