@@ -108,7 +108,7 @@ We may also disclose information if we are legally required to do so.
 
 ## DO OUR APPS OFFER SUBSCRIPTIONS?
 
-Some of our apps offer optional auto-renewable subscriptions. This currently applies to **Battery Care Alarm** and **Painter Values Check**. In Painter Values Check the subscription is yearly and its only effect is to remove every ad from the app for a year.
+Some of our apps offer optional auto-renewable subscriptions. This currently applies to **Battery Care Alarm**, **Painter Values Check** and **TrueSheet**. In Painter Values Check the subscription is yearly and its only effect is to remove every ad from the app for a year.
 
 Payments are processed by Apple through your Apple Account. We never receive, see or store your payment details. The app only asks the App Store whether an active subscription exists, in order to unlock the paid features on your device.
 
@@ -139,7 +139,7 @@ Our apps ask only for what they need, and each app asks for a different set. You
 - **Crash reports (Firebase Crashlytics):** retained for 90 days.
 - **Advertising data (AdMob):** retained by Google according to its own policies.
 - **Support emails:** kept only as long as needed to resolve your query.
-- **Data on your device:** kept until you delete it in the app or uninstall the app. Uninstalling removes everything the app stored locally, including any sounds you imported and any images the app was working with.
+- **Data on your device:** kept until you delete it in the app or uninstall the app. Uninstalling removes everything the app stored locally, including any sounds you imported and any images the app was working with. The one exception is TrueSheet's count of free prints, which can remain.
 
 **TrueSheet:** we keep nothing. Your projects remain until you delete them. Uninstalling the app removes them from the device, but the copies in iCloud remain until you delete the projects, or the app's data in your iCloud settings.
 
@@ -155,7 +155,7 @@ Because our apps have no accounts, we cannot identify you from our side — the 
 
 - **Withdraw advertising consent:** Settings → Privacy & Security → Tracking, and turn off the app's switch. In the EEA and UK you can also reopen the consent options from within the app.
 - **Reset your advertising identifier:** Settings → Privacy & Security → Tracking.
-- **Delete everything stored locally:** uninstall the app.
+- **Delete everything stored locally:** uninstall the app. In TrueSheet, the count of free prints can remain.
 - **Opt out of usage analytics:** stop using the app, or contact us at the address below and we will explain what is available for your case.
 
 If you are in the EEA or the UK, you also have the right to lodge a complaint with your local data protection authority. If you are a California resident, you have the rights granted by the CCPA/CPRA, including the right not to be discriminated against for exercising them.
