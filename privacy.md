@@ -87,8 +87,8 @@ If you hold an active ad-removing subscription, the app does not request ads at 
 
 In **Painter Values Check**, the ads depend on the version you have installed:
 
-- **From version 4.0**, the free version shows one ad on the results screen. You can also choose to watch a rewarded ad to get 2 more free analyses; it plays only if you ask for it. There are no banner ads, no full-screen ads between screens and no ads when you open the app. Both the subscription and the one-time purchase remove the ads.
-- **Earlier versions** also show banner ads, full-screen ads and ads when you open the app. The subscription removes them.
+- **From version 4.0**, the free version has only two ads: a native ad on the results screen, and a rewarded ad you can choose to watch to get 2 more free analyses, which plays only if you ask for it. There are no banner ads, no full-screen ads between screens and no ads when you open the app. Both the subscription and the one-time purchase remove the ads.
+- **Earlier versions** may also show banner ads, full-screen ads and ads when you open the app. The subscription removes them.
 
 Sharing an advertising identifier with Google for personalized advertising may be considered "sharing" for cross-context behavioral advertising under some laws, including the California Consumer Privacy Act as amended. We do not receive money for your data, and we do not sell it. You can stop that sharing at any time by turning off tracking for the app in Settings → Privacy & Security → Tracking, or by withdrawing consent in the app's privacy options.
 
