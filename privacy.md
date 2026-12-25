@@ -83,12 +83,12 @@ The free versions of our apps show ads through Google AdMob.
 - Where required (for example, in the EEA and the UK), we also show Google's User Messaging Platform consent form, where you can accept or manage what advertising partners may do with your data. If you do not consent, you may see non-personalized ads instead.
 - Our apps include SKAdNetwork, Apple's privacy-preserving attribution system, which lets advertisers measure campaigns without identifying you.
 
-If you hold an active ad-removing subscription, the app does not request ads at all. In that case no advertising identifier is shared with Google, and the app does not show you the tracking prompt or the advertising consent form, because there is nothing to consent to.
+If you hold an active ad-removing subscription or one-time purchase, the app does not request ads at all. In that case no advertising identifier is shared with Google, and the app does not show you the tracking prompt or the advertising consent form, because there is nothing to consent to.
 
 In **Painter Values Check**, the ads depend on the version you have installed:
 
-- **From version 4.0**, the free version has only two ads: a native ad on the results screen, and a rewarded ad you can choose to watch to get 2 more free analyses, which plays only if you ask for it. There are no banner ads, no full-screen ads between screens and no ads when you open the app. Both the subscription and the one-time purchase remove the ads.
-- **Earlier versions** may also show banner ads, full-screen ads and ads when you open the app. The subscription removes them.
+- **From version 4.0**, the free version has only two ads: a native ad on the results screen, and a rewarded ad on the purchase screen, which plays only if you tap it and gives you 2 more free analyses if you watch it to the end. There are no banner ads, no full-screen ads between screens and no ads when you open the app. The app still contacts Google when it starts, to check whether the consent form is needed and, where consent allows it, to start AdMob. Both the subscription and the one-time purchase remove the ads and skip that step.
+- **Earlier versions** also show a banner ad, full-screen ads and an ad when you open the app. The subscription removes them.
 
 Sharing an advertising identifier with Google for personalized advertising may be considered "sharing" for cross-context behavioral advertising under some laws, including the California Consumer Privacy Act as amended. We do not receive money for your data, and we do not sell it. You can stop that sharing at any time by turning off tracking for the app in Settings → Privacy & Security → Tracking, or by withdrawing consent in the app's privacy options.
 
