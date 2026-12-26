@@ -45,7 +45,9 @@
     - label: Lite version
       url: https://apps.apple.com/us/app/parallax-layers-lite/id1511759174
 
-# On launch: replace "status" with a "links" block, like the apps above.
 - name: TrueSheet
+  icon: /img/truesheet.png
   text: Set the exact size of your photos and print them on one sheet, just as you see them.
-  status: Coming soon
+  links:
+    - label: App Store
+      url: https://apps.apple.com/us/app/truesheet-exact-photo-print/id6851099842
