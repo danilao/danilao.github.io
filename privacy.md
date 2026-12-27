@@ -168,7 +168,7 @@ Our apps ask only for what they need, and each app asks for a different set. You
 - **Crash reports (Firebase Crashlytics):** retained for 90 days.
 - **Advertising data (AdMob):** retained by Google according to its own policies.
 - **Support emails:** kept only as long as needed to resolve your query.
-- **Data on your device:** kept until you delete it in the app or uninstall the app. Uninstalling removes everything the app stored locally, including any sounds you imported and any images the app was working with. The exceptions are TrueSheet's count of free prints, from version 4.0, Painter Values Check's count of free analyses and, from version 5.0, Battery Care Alarm's count of free alarms, which can remain in your device's Keychain and in your iCloud storage.
+- **Data on your device:** kept until you delete it in the app or uninstall the app. Uninstalling removes everything the app stored locally, including any sounds you imported and any images the app was working with. The exceptions are TrueSheet's count of free prints; Painter Values Check's count of free analyses, from version 4.0; and Battery Care Alarm's count of free alarms, from version 5.0. These counts can remain in your device's Keychain and in your iCloud storage.
 
 **TrueSheet:** we keep nothing. Your projects remain until you delete them. Uninstalling the app removes them from the device, but the copies in iCloud remain until you delete the projects, or the app's data in your iCloud settings.
 
