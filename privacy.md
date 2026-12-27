@@ -4,7 +4,7 @@ layout: default
 
 # Privacy Policy
 
-Last updated: December 25, 2026
+Last updated: December 27, 2026
 
 This privacy policy explains how Dani Lao's pineappslab ("we", "us") handles information in the iOS apps we publish on the App Store. It applies to all of our apps; where something applies only to a specific app, we say so.
 
@@ -27,9 +27,10 @@ We do not offer accounts or social logins, so we never receive names, passwords,
 
 When you use our apps, the following is collected automatically by the tools we use:
 
-- **Usage events.** Which screens are opened and which actions are taken — for example, in Battery Care Alarm: that an alarm was armed or disarmed, that the target level was reached, that the subscription screen was shown, or that a purchase was started, completed, cancelled or failed. In Painter Values Check: that a photo was captured with the camera or imported from the photo library, that one of the calculated versions of an image was exported, and that the subscription screen was shown; from version 4.0, also which product was purchased (the subscription or the one-time purchase). These events include basic technical context such as the device model, the app version and the operating system version. They do not include your name, your email address or your contacts.
+- **Usage events.** Which screens are opened and which actions are taken — for example, in Battery Care Alarm: that an alarm was armed or disarmed, that the target level was reached, that the subscription screen was shown, or that a purchase was started, completed, cancelled or failed; from version 5.0, also how many free alarms have been used, whether a rewarded ad was watched, and which product was purchased (a subscription or the one-time purchase) and its price. In Painter Values Check: that a photo was captured with the camera or imported from the photo library, that one of the calculated versions of an image was exported, and that the subscription screen was shown; from version 4.0, also which product was purchased (the subscription or the one-time purchase). These events include basic technical context such as the device model, the app version and the operating system version. They do not include your name, your email address or your contacts.
 - **Crash reports.** If an app crashes, a report is generated with the state of the app at that moment (stack trace, device model, OS version) so we can fix the problem.
 - **Advertising identifiers.** In apps that show ads, an advertising identifier may be used to select and measure ads. See *Do our apps show ads?* below — this only happens with your explicit permission.
+- **Approximate location.** In apps that show ads, Google AdMob may estimate your approximate location from your IP address, in order to show and measure ads. Our apps do not ask for access to your device's location for this, and we never receive it.
 
 **TrueSheet:** none. The app does not record how you use it, and does not send us or any third party usage events, crash reports or advertising identifiers.
 
@@ -38,6 +39,8 @@ When you use our apps, the following is collected automatically by the tools we 
 Most of what our apps handle never leaves your device.
 
 In **Battery Care Alarm**, this includes your target battery level and settings, the battery readings used to estimate how long is left (discarded when the alarm is disarmed), whether the alarm is armed, and any alarm sound you import. Imported audio files are copied into the app's own folder on your device and are never uploaded anywhere.
+
+From version 5.0, Battery Care Alarm also keeps a count of the free alarms you have used and of the ones you have earned by watching rewarded ads, in your device's Keychain and in your iCloud storage, provided by Apple. We have no access to your iCloud storage. The count can remain after you uninstall the app, so reinstalling does not restart the free alarms.
 
 In **Painter Values Check**, this includes every image the app works with. Camera frames, photos you import, the grayscale and reduced-value versions the app calculates, and the colour palettes it extracts are all processed on your device and are never uploaded anywhere. The live camera preview is analysed frame by frame on the device and no frame is stored or transmitted. A result leaves the app only if you choose to share or save it yourself, through the standard iOS share sheet, and then it goes wherever you send it.
 
@@ -82,8 +85,14 @@ The free versions of our apps show ads through Google AdMob.
 - Before any tracking happens, iOS shows you the App Tracking Transparency prompt. If you decline, the advertising identifier (IDFA) is not used to track you across other companies' apps and websites.
 - Where required (for example, in the EEA and the UK), we also show Google's User Messaging Platform consent form, where you can accept or manage what advertising partners may do with your data. If you do not consent, you may see non-personalized ads instead.
 - Our apps include SKAdNetwork, Apple's privacy-preserving attribution system, which lets advertisers measure campaigns without identifying you.
+- To show and measure ads, AdMob also receives your IP address, from which it may estimate your **approximate location**.
 
 If you hold an active ad-removing subscription or one-time purchase, the app does not request ads at all. In that case no advertising identifier is shared with Google, and the app does not show you the tracking prompt or the advertising consent form, because there is nothing to consent to.
+
+In **Battery Care Alarm**, the ads depend on the version you have installed:
+
+- **From version 5.0**, the free version has only two ads: a banner on the alarm screen, and a rewarded ad on the purchase screen, which plays only if you tap it and gives you 2 more free alarms if you watch it to the end. Both the subscription and the one-time purchase remove the ads.
+- **Earlier versions** also show ads on other screens, full-screen ads and an ad when you open the app. The subscription removes them.
 
 In **Painter Values Check**, the ads depend on the version you have installed:
 
@@ -103,7 +112,7 @@ We do not sell your information and we do not share it with anyone other than th
 | Google — Firebase Analytics | Anonymous usage events and basic device information | Usage statistics |
 | Google — Firebase Crashlytics | Crash reports and device information | Diagnosing and fixing crashes |
 | Google — Firebase Remote Config | Nothing; the app only downloads configuration | Adjusting app settings without an update |
-| Google — AdMob | Advertising identifier (only with your permission), ad interaction data | Showing and measuring ads |
+| Google — AdMob | Advertising identifier (only with your permission), IP address and the approximate location estimated from it, ad interaction data | Showing and measuring ads |
 | Apple | Purchase and subscription data | Processing payments and validating subscriptions |
 
 Not every app uses every service. Painter Values Check uses Firebase Analytics, Firebase Crashlytics, AdMob and Apple's payment processing; it does not use Firebase Remote Config.
@@ -118,6 +127,13 @@ We may also disclose information if we are legally required to do so.
 
 Some of our apps offer optional auto-renewable subscriptions. This currently applies to **Battery Care Alarm**, **Painter Values Check** and **TrueSheet**.
 
+In **Battery Care Alarm**, what you can buy depends on the version you have installed:
+
+- **From version 5.0**, the free version includes 8 alarms in total, plus 2 more each time you choose to watch a rewarded ad. You can unlock unlimited alarms, the paid features and no ads with a monthly or yearly subscription, or with a one-time purchase. The one-time purchase does not renew.
+- **In earlier versions**, only the monthly and yearly subscriptions are available.
+
+If you already have a subscription and buy the one-time purchase, the subscription is not cancelled automatically: you need to cancel it in your Apple Account settings.
+
 In **Painter Values Check**, what you can buy depends on the version you have installed:
 
 - **From version 4.0**, the free version includes 8 analyses in total, plus 2 more if you choose to watch a rewarded ad. You can unlock unlimited analyses without ads with a subscription or with a one-time purchase. The one-time purchase does not renew.
@@ -125,7 +141,7 @@ In **Painter Values Check**, what you can buy depends on the version you have in
 
 Payments are processed by Apple through your Apple Account. We never receive, see or store your payment details. The app only asks the App Store whether an active subscription (or one-time purchase, where the app offers one) exists, in order to unlock the paid features on your device.
 
-We collect anonymous usage statistics about the subscription flow — for example, that the subscription screen was shown, that a purchase was started, and whether it completed, was cancelled or failed. These statistics are aggregated, are not linked to your identity, and never include payment information. In Painter Values Check, from version 4.0, they also include which product was purchased.
+We collect anonymous usage statistics about the subscription flow — for example, that the subscription screen was shown, that a purchase was started, and whether it completed, was cancelled or failed. These statistics are aggregated, are not linked to your identity, and never include payment information. In Painter Values Check, from version 4.0, they also include which product was purchased. In Battery Care Alarm, from version 5.0, they also include which product was purchased and its price.
 
 You can manage or cancel a subscription at any time in the Settings app of your device, under your Apple Account. Cancelling stops future renewals; it does not retroactively refund the current period.
 
@@ -140,7 +156,7 @@ Our apps ask only for what they need, and each app asks for a different set. You
 - **The file picker** — in apps that let you import your own files. The app only receives the file you pick; it has no access to the rest of your files.
 - **Camera and photo library** — some of our apps may request these where the feature requires it. They are only requested at the moment you use such a feature.
 
-**Battery Care Alarm** requests notifications, tracking and the file picker. It does not request camera, photo library, location, contacts or microphone access.
+**Battery Care Alarm** requests notifications, tracking and the file picker. It does not request camera, photo library, location, contacts or microphone access. The approximate location that AdMob may estimate comes from your IP address, not from a location permission.
 
 **Painter Values Check** requests the camera, in order to measure the tonal values of what you point it at, and tracking, in order to show ads. Photos you import are chosen in the system photo picker, which hands the app only the picture you select and gives it no access to the rest of your library. The app asks for permission to add to your photo library only if you choose to save a result there from the share sheet. It does not request notifications, location, contacts or microphone access.
 
@@ -152,7 +168,7 @@ Our apps ask only for what they need, and each app asks for a different set. You
 - **Crash reports (Firebase Crashlytics):** retained for 90 days.
 - **Advertising data (AdMob):** retained by Google according to its own policies.
 - **Support emails:** kept only as long as needed to resolve your query.
-- **Data on your device:** kept until you delete it in the app or uninstall the app. Uninstalling removes everything the app stored locally, including any sounds you imported and any images the app was working with. The exceptions are TrueSheet's count of free prints and, from version 4.0, Painter Values Check's count of free analyses, which can remain in your device's Keychain and in your iCloud storage.
+- **Data on your device:** kept until you delete it in the app or uninstall the app. Uninstalling removes everything the app stored locally, including any sounds you imported and any images the app was working with. The exceptions are TrueSheet's count of free prints, from version 4.0, Painter Values Check's count of free analyses and, from version 5.0, Battery Care Alarm's count of free alarms, which can remain in your device's Keychain and in your iCloud storage.
 
 **TrueSheet:** we keep nothing. Your projects remain until you delete them. Uninstalling the app removes them from the device, but the copies in iCloud remain until you delete the projects, or the app's data in your iCloud settings.
 
@@ -168,7 +184,7 @@ Because our apps have no accounts, we cannot identify you from our side — the 
 
 - **Withdraw advertising consent:** Settings → Privacy & Security → Tracking, and turn off the app's switch. In the EEA and UK you can also reopen the consent options from within the app.
 - **Reset your advertising identifier:** Settings → Privacy & Security → Tracking.
-- **Delete everything stored locally:** uninstall the app. In TrueSheet, the count of free prints can remain. In Painter Values Check, from version 4.0, the count of free analyses can remain.
+- **Delete everything stored locally:** uninstall the app. In TrueSheet, the count of free prints can remain. In Painter Values Check, from version 4.0, the count of free analyses can remain. In Battery Care Alarm, from version 5.0, the count of free alarms can remain.
 - **Opt out of usage analytics:** stop using the app, or contact us at the address below and we will explain what is available for your case.
 
 If you are in the EEA or the UK, you also have the right to lodge a complaint with your local data protection authority. If you are a California resident, you have the rights granted by the CCPA/CPRA, including the right not to be discriminated against for exercising them.
