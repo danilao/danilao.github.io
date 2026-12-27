@@ -3,7 +3,7 @@ layout: default
 ---
 
 # Terms & Conditions
-**Last updated 04/20/2020**  
+**Last updated 12/27/2026**  
 
 The following document outlines the pineappslab's apps and sites Terms of Use. Before using these products, you must read, understand and agree to these terms. Please read the document carefully, and also review our [Privacy Policy](privacy.md).
 
@@ -129,14 +129,18 @@ You must not:
 From time to time, pineappslab may add new features to the Site and the Services, remove existing features from the Site and the Services, or otherwise modify the Site and the Services (including their functionality, “look-and-feel”, universal resource locators and software components).
 
 
-## 10. Disclaimer
+## 10. Availability of our apps
+We may modify, suspend or withdraw any of our apps at any time, and it may not be possible to give advance notice. To the extent permitted by law, we will not be liable for any damages arising from this. Nothing in these terms limits the rights you have as a consumer under the law, including any refunds that may be due.
+
+
+## 11. Disclaimer
 THE SITE, THE pineappslab CONTENT, THE pineappslab TOOLS AND THE SERVICES ARE PROVIDED “AS IS” AND “AS AVAILABLE”. pineappslab DISCLAIMS ALL TERMS, CONDITIONS, GUARANTEES, REPRESENTATIONS AND WARRANTIES (EXPRESS, IMPLIED, STATUTORY AND OTHERWISE), IN RESPECT OF THE SITE, THE pineappslab CONTENT, THE pineappslab TOOLS AND THE SERVICES, INCLUDING THOSE OF MERCHANTABILITY, NON-INFRINGEMENT, TITLE, QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
 
-## 11. Limitation of Liability
+## 12. Limitation of Liability
 YOU USE THE SITE, THE pineappslab CONTENT, THE pineappslab TOOLS AND THE SERVICES AT YOUR OWN RISK. pineappslab WILL NOT BE LIABLE FOR ANY LOSS IN CONNECTION TO THE USE OF, OR INABILITY TO USE, THE SITE, THE pineappslab CONTENT, THE pineappslab TOOLS AND THE SERVICES, INCLUDING ANY LOSS TO YOUR CONTENT. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, AND WITHOUT LIMITING THE PREVIOUS SENTENCE, pineappslab WILL NOT BE LIABLE FOR ANY INDIRECT, CONSEQUENTIAL, INCIDENTAL, SPECIAL, PUNITIVE OR EXEMPLARY DAMAGES WHATSOEVER IN CONNECTION WITH THE SITE, THE pineappslab CONTENT, THE pineappslab TOOLS OR THE SERVICES.
 
 
-## 12. Indemnity.
+## 13. Indemnity.
 YOU WILL INDEMNIFY PINEAPPSLAB AND ITS AFFILIATES, OFFICERS, DIRECTORS, SHAREHOLDERS, EMPLOYEES, REPRESENTATIVES, LICENSORS AND LICENSEES (COLLECTIVELY, THE “INDEMNITEES”) AND HOLD THE INDEMNITIES HARMLESS FROM AND AGAINST ALL DAMAGES, INJURIES, LIABILITIES, COSTS, EXPENSES AND LEGAL FEES THAT ANY OF THEM MAY INCUR IN CONNECTION WITH:
 
 YOUR CONTENT, INCLUDING CLAIMS THAT YOUR CONTENT OR THE EXPLOITATION OF IT AS PERMITTED BY THIS AGREEMENT INFRINGES OR VIOLATES THE RIGHTS OF ANY THIRD PARTY;
@@ -147,7 +151,7 @@ THE UNTRUTHFULNESS OR INACCURACY OF ANY OF YOUR REPRESENTATIONS OR WARRANTIES TO
 
 YOUR BREACH OF ANY OBLIGATION, REPRESENTATION OR WARRANTY IN THIS AGREEMENT.
 
-## 13. Modifications to this Agreement
+## 14. Modifications to this Agreement
 From time to time in our sole discretion pineappslab may modify the terms of this Agreement by posting the modifications on the Site. You will be bound by the modified terms after the modified terms have been emailed to you or have been posted on the Site for 30 days.
 
 
