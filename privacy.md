@@ -4,7 +4,7 @@ layout: default
 
 # Privacy Policy
 
-Last updated: December 27, 2026
+Last updated: December 28, 2026
 
 This privacy policy explains how Dani Lao's pineappslab ("we", "us") handles information in the iOS apps we publish on the App Store. It applies to all of our apps; where something applies only to a specific app, we say so.
 
@@ -27,7 +27,7 @@ We do not offer accounts or social logins, so we never receive names, passwords,
 
 When you use our apps, the following is collected automatically by the tools we use:
 
-- **Usage events.** Which screens are opened and which actions are taken — for example, in Battery Care Alarm: that an alarm was armed or disarmed, that the target level was reached, that the subscription screen was shown, or that a purchase was started, completed, cancelled or failed; from version 5.0, also how many free alarms have been used, whether a rewarded ad was watched, and which product was purchased (a subscription or the one-time purchase) and its price. In Painter Values Check: that a photo was captured with the camera or imported from the photo library, that one of the calculated versions of an image was exported, and that the subscription screen was shown; from version 4.0, also which product was purchased (the subscription or the one-time purchase). These events include basic technical context such as the device model, the app version and the operating system version. They do not include your name, your email address or your contacts.
+- **Usage events.** Which screens are opened and which actions are taken — for example, in Battery Care Alarm: that an alarm was armed or disarmed, that the target level was reached, that the subscription screen was shown, or that a purchase was started, completed, cancelled or failed; from version 5.0, also how many free alarms have been used, whether a rewarded ad was watched, and which product was purchased (a subscription or the one-time purchase) and its price. In Painter Values Check: that a photo was captured with the camera or imported from the photo library, that one of the calculated versions of an image was exported, and that the subscription screen was shown; from version 4.0, also which product was purchased (the subscription or the one-time purchase). In Recipe Sizer, from version 3.0: which product was purchased (the subscription or the one-time purchase), its price and currency, and the result of the purchase attempt; which type of plan you have; how many recipes you have saved; and how many rewarded ads you have watched. The names of your recipes and ingredients are never included. These events include basic technical context such as the device model, the app version and the operating system version. They do not include your name, your email address or your contacts.
 - **Crash reports.** If an app crashes, a report is generated with the state of the app at that moment (stack trace, device model, OS version) so we can fix the problem.
 - **Advertising identifiers.** In apps that show ads, an advertising identifier may be used to select and measure ads. See *Do our apps show ads?* below — this only happens with your explicit permission.
 - **Approximate location.** In apps that show ads, Google AdMob may estimate your approximate location from your IP address, in order to show and measure ads. Our apps do not ask for access to your device's location for this, and we never receive it.
@@ -45,6 +45,10 @@ From version 5.0, Battery Care Alarm also keeps a count of the free alarms you h
 In **Painter Values Check**, this includes every image the app works with. Camera frames, photos you import, the grayscale and reduced-value versions the app calculates, and the colour palettes it extracts are all processed on your device and are never uploaded anywhere. The live camera preview is analysed frame by frame on the device and no frame is stored or transmitted. A result leaves the app only if you choose to share or save it yourself, through the standard iOS share sheet, and then it goes wherever you send it.
 
 From version 4.0, Painter Values Check also keeps a count of the free analyses you have used, in your device's Keychain and in your iCloud storage, provided by Apple. We have no access to your iCloud storage. The count contains none of your images, and it can remain after you uninstall the app, so reinstalling does not restart the free analyses.
+
+In **Recipe Sizer**, from version 3.0, your recipes are stored on your device and synced through your own iCloud storage, provided by Apple. We have no access to your iCloud storage, and we never receive your recipes.
+
+From version 3.0, Recipe Sizer also keeps a count of the rewarded ads you have watched, in your device's Keychain and in your iCloud storage. The count contains nothing from your recipes, and it can remain after you uninstall the app, so reinstalling does not restart it.
 
 **TrueSheet:** the images you add, your projects and your settings are stored on your device. The app keeps its own copy of each image, without the location or camera details of the original. If you use iCloud, your projects are also saved in your private iCloud storage, provided by Apple, so they appear on your other devices. We have no access to it.
 
@@ -99,6 +103,11 @@ In **Painter Values Check**, the ads depend on the version you have installed:
 - **From version 4.0**, the free version has only two ads: a native ad on the results screen, and a rewarded ad on the purchase screen, which plays only if you tap it and gives you 2 more free analyses if you watch it to the end. There are no banner ads, no full-screen ads between screens and no ads when you open the app. The app still contacts Google when it starts, to check whether the consent form is needed and, where consent allows it, to start AdMob. Both the subscription and the one-time purchase remove the ads and skip that step.
 - **Earlier versions** also show a banner ad, full-screen ads and an ad when you open the app. The subscription removes them.
 
+In **Recipe Sizer**, the ads depend on the version you have installed:
+
+- **From version 3.0**, the only ad is a rewarded ad, which plays only if you choose to watch it in order to create another recipe once you have reached the free limit. The app asks for permission to track you before it shows the first ad. If you decline, the advertising identifier is not used to track you.
+- **Earlier versions** show other ads, and also ask for permission to track you.
+
 Sharing an advertising identifier with Google for personalized advertising may be considered "sharing" for cross-context behavioral advertising under some laws, including the California Consumer Privacy Act as amended. We do not receive money for your data, and we do not sell it. You can stop that sharing at any time by turning off tracking for the app in Settings → Privacy & Security → Tracking, or by withdrawing consent in the app's privacy options.
 
 **TrueSheet** shows no ads and does not track you, in either the free or the full version.
@@ -125,7 +134,7 @@ We may also disclose information if we are legally required to do so.
 
 ## DO OUR APPS OFFER SUBSCRIPTIONS?
 
-Some of our apps offer optional auto-renewable subscriptions. This currently applies to **Battery Care Alarm**, **Painter Values Check** and **TrueSheet**.
+Some of our apps offer optional auto-renewable subscriptions. This currently applies to **Battery Care Alarm**, **Painter Values Check**, **Recipe Sizer** (from version 3.0) and **TrueSheet**.
 
 In **Battery Care Alarm**, what you can buy depends on the version you have installed:
 
@@ -139,9 +148,14 @@ In **Painter Values Check**, what you can buy depends on the version you have in
 - **From version 4.0**, the free version includes 8 analyses in total, plus 2 more if you choose to watch a rewarded ad. You can unlock unlimited analyses without ads with a subscription or with a one-time purchase. The one-time purchase does not renew.
 - **In earlier versions**, the subscription is yearly and its only effect is to remove every ad from the app for a year.
 
+In **Recipe Sizer**, what you can buy depends on the version you have installed:
+
+- **From version 3.0**, the free version lets you save 3 recipes. If you already had more, you keep them all. To create another one, you can choose to watch a rewarded ad, or unlock unlimited recipes with a yearly subscription or with a one-time purchase. The one-time purchase does not renew. Neither can be shared through Apple's Family Sharing.
+- **Earlier versions** offer no purchases.
+
 Payments are processed by Apple through your Apple Account. We never receive, see or store your payment details. The app only asks the App Store whether an active subscription (or one-time purchase, where the app offers one) exists, in order to unlock the paid features on your device.
 
-We collect anonymous usage statistics about the subscription flow — for example, that the subscription screen was shown, that a purchase was started, and whether it completed, was cancelled or failed. These statistics are aggregated, are not linked to your identity, and never include payment information. In Painter Values Check, from version 4.0, they also include which product was purchased. In Battery Care Alarm, from version 5.0, they also include which product was purchased and its price.
+We collect anonymous usage statistics about the subscription flow — for example, that the subscription screen was shown, that a purchase was started, and whether it completed, was cancelled or failed. These statistics are aggregated, are not linked to your identity, and never include payment information. In Painter Values Check, from version 4.0, they also include which product was purchased. In Battery Care Alarm, from version 5.0, they also include which product was purchased and its price. In Recipe Sizer, from version 3.0, they also include which product was purchased, its price and its currency, and they are not used to track you.
 
 You can manage or cancel a subscription at any time in the Settings app of your device, under your Apple Account. Cancelling stops future renewals; it does not retroactively refund the current period.
 
@@ -160,6 +174,8 @@ Our apps ask only for what they need, and each app asks for a different set. You
 
 **Painter Values Check** requests the camera, in order to measure the tonal values of what you point it at, and tracking, in order to show ads. Photos you import are chosen in the system photo picker, which hands the app only the picture you select and gives it no access to the rest of your library. The app asks for permission to add to your photo library only if you choose to save a result there from the share sheet. It does not request notifications, location, contacts or microphone access.
 
+**Recipe Sizer** requests tracking, in order to show ads. From version 3.0, it does so before it shows the first ad.
+
 **TrueSheet:** none for your photo library. You choose images with Apple's photo picker, from Files, or by dragging them in, and the app receives only the ones you choose. TrueSheet does not use the camera, notifications, location, contacts, microphone or tracking.
 
 ## HOW LONG DO WE KEEP YOUR INFORMATION?
@@ -168,7 +184,7 @@ Our apps ask only for what they need, and each app asks for a different set. You
 - **Crash reports (Firebase Crashlytics):** retained for 90 days.
 - **Advertising data (AdMob):** retained by Google according to its own policies.
 - **Support emails:** kept only as long as needed to resolve your query.
-- **Data on your device:** kept until you delete it in the app or uninstall the app. Uninstalling removes everything the app stored locally, including any sounds you imported and any images the app was working with. The exceptions are TrueSheet's count of free prints; Painter Values Check's count of free analyses, from version 4.0; and Battery Care Alarm's count of free alarms, from version 5.0. These counts can remain in your device's Keychain and in your iCloud storage.
+- **Data on your device:** kept until you delete it in the app or uninstall the app. Uninstalling removes everything the app stored locally, including any sounds you imported and any images the app was working with. The exceptions are TrueSheet's count of free prints; Painter Values Check's count of free analyses, from version 4.0; Battery Care Alarm's count of free alarms, from version 5.0; and Recipe Sizer's count of rewarded ads watched, from version 3.0. These counts can remain in your device's Keychain and in your iCloud storage. The recipes that Recipe Sizer has synced can also remain in your iCloud storage until you delete them, or the app's data in your iCloud settings.
 
 **TrueSheet:** we keep nothing. Your projects remain until you delete them. Uninstalling the app removes them from the device, but the copies in iCloud remain until you delete the projects, or the app's data in your iCloud settings.
 
@@ -184,7 +200,7 @@ Because our apps have no accounts, we cannot identify you from our side — the 
 
 - **Withdraw advertising consent:** Settings → Privacy & Security → Tracking, and turn off the app's switch. In the EEA and UK you can also reopen the consent options from within the app.
 - **Reset your advertising identifier:** Settings → Privacy & Security → Tracking.
-- **Delete everything stored locally:** uninstall the app. In TrueSheet, the count of free prints can remain. In Painter Values Check, from version 4.0, the count of free analyses can remain. In Battery Care Alarm, from version 5.0, the count of free alarms can remain.
+- **Delete everything stored locally:** uninstall the app. In TrueSheet, the count of free prints can remain. In Painter Values Check, from version 4.0, the count of free analyses can remain. In Battery Care Alarm, from version 5.0, the count of free alarms can remain. In Recipe Sizer, from version 3.0, the count of rewarded ads watched and the recipes synced to your iCloud can remain.
 - **Opt out of usage analytics:** stop using the app, or contact us at the address below and we will explain what is available for your case.
 
 If you are in the EEA or the UK, you also have the right to lodge a complaint with your local data protection authority. If you are a California resident, you have the rights granted by the CCPA/CPRA, including the right not to be discriminated against for exercising them.
