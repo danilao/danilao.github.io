@@ -29,7 +29,7 @@ When you use our apps, the following is collected automatically by the tools we 
 
 - **Usage events.** Which screens are opened and which actions are taken — for example, in Battery Care Alarm: that an alarm was armed or disarmed, that the target level was reached, that the subscription screen was shown, or that a purchase was started, completed, cancelled or failed; from version 5.0, also how many free alarms have been used, whether a rewarded ad was watched, and which product was purchased (a subscription or the one-time purchase) and its price. In Painter Values Check: that a photo was captured with the camera or imported from the photo library, that one of the calculated versions of an image was exported, and that the subscription screen was shown; from version 4.0, also which product was purchased (the subscription or the one-time purchase). In Recipe Sizer, from version 3.0: which product was purchased (the subscription or the one-time purchase), its price and currency, and the result of the purchase attempt; which type of plan you have; how many recipes you have saved; and how many rewarded ads you have watched. The names of your recipes and ingredients are never included. These events include basic technical context such as the device model, the app version and the operating system version. They do not include your name, your email address or your contacts.
 - **Crash reports.** If an app crashes, a report is generated with the state of the app at that moment (stack trace, device model, OS version) so we can fix the problem.
-- **Advertising identifiers.** In apps that show ads, an advertising identifier may be used to select and measure ads. See *Do our apps show ads?* below — this only happens with your explicit permission. From version 3.0, Recipe Sizer does not ask for that permission, so it has no access to this identifier.
+- **Advertising identifiers.** In apps that show ads, an advertising identifier may be used to select and measure ads. See *Do our apps show ads?* below — this only happens with your explicit permission.
 - **Approximate location.** In apps that show ads, Google AdMob may estimate your approximate location from your IP address, in order to show and measure ads. Our apps do not ask for access to your device's location for this, and we never receive it.
 
 **TrueSheet:** none. The app does not record how you use it, and does not send us or any third party usage events, crash reports or advertising identifiers.
@@ -86,7 +86,7 @@ If you are in the European Economic Area or the United Kingdom, we rely on:
 
 The free versions of our apps show ads through Google AdMob.
 
-- Before any tracking happens, iOS shows you the App Tracking Transparency prompt. If you decline, the advertising identifier (IDFA) is not used to track you across other companies' apps and websites. Recipe Sizer, from version 3.0, does not track you, so it does not show this prompt.
+- Before any tracking happens, iOS shows you the App Tracking Transparency prompt. If you decline, the advertising identifier (IDFA) is not used to track you across other companies' apps and websites.
 - Where required (for example, in the EEA and the UK), we also show Google's User Messaging Platform consent form, where you can accept or manage what advertising partners may do with your data. If you do not consent, you may see non-personalized ads instead.
 - Our apps include SKAdNetwork, Apple's privacy-preserving attribution system, which lets advertisers measure campaigns without identifying you.
 - To show and measure ads, AdMob also receives your IP address, from which it may estimate your **approximate location**.
@@ -105,8 +105,8 @@ In **Painter Values Check**, the ads depend on the version you have installed:
 
 In **Recipe Sizer**, the ads depend on the version you have installed:
 
-- **From version 3.0**, the only ad is a rewarded ad, which plays only if you choose to watch it in order to create another recipe once you have reached the free limit. The app does not ask for permission to track you and does not use the advertising identifier.
-- **Earlier versions** show other ads, and ask for permission to track you.
+- **From version 3.0**, the only ad is a rewarded ad, which plays only if you choose to watch it in order to create another recipe once you have reached the free limit. The app asks for permission to track you before it shows the first ad. If you decline, the advertising identifier is not used to track you.
+- **Earlier versions** show other ads, and also ask for permission to track you.
 
 Sharing an advertising identifier with Google for personalized advertising may be considered "sharing" for cross-context behavioral advertising under some laws, including the California Consumer Privacy Act as amended. We do not receive money for your data, and we do not sell it. You can stop that sharing at any time by turning off tracking for the app in Settings → Privacy & Security → Tracking, or by withdrawing consent in the app's privacy options.
 
@@ -155,7 +155,7 @@ In **Recipe Sizer**, what you can buy depends on the version you have installed:
 
 Payments are processed by Apple through your Apple Account. We never receive, see or store your payment details. The app only asks the App Store whether an active subscription (or one-time purchase, where the app offers one) exists, in order to unlock the paid features on your device.
 
-We collect anonymous usage statistics about the subscription flow — for example, that the subscription screen was shown, that a purchase was started, and whether it completed, was cancelled or failed. These statistics are aggregated, are not linked to your identity, and never include payment information. In Painter Values Check, from version 4.0, they also include which product was purchased. In Battery Care Alarm, from version 5.0, they also include which product was purchased and its price. In Recipe Sizer, from version 3.0, they also include which product was purchased, its price and its currency.
+We collect anonymous usage statistics about the subscription flow — for example, that the subscription screen was shown, that a purchase was started, and whether it completed, was cancelled or failed. These statistics are aggregated, are not linked to your identity, and never include payment information. In Painter Values Check, from version 4.0, they also include which product was purchased. In Battery Care Alarm, from version 5.0, they also include which product was purchased and its price. In Recipe Sizer, from version 3.0, they also include which product was purchased, its price and its currency, and they are not used to track you.
 
 You can manage or cancel a subscription at any time in the Settings app of your device, under your Apple Account. Cancelling stops future renewals; it does not retroactively refund the current period.
 
@@ -174,7 +174,7 @@ Our apps ask only for what they need, and each app asks for a different set. You
 
 **Painter Values Check** requests the camera, in order to measure the tonal values of what you point it at, and tracking, in order to show ads. Photos you import are chosen in the system photo picker, which hands the app only the picture you select and gives it no access to the rest of your library. The app asks for permission to add to your photo library only if you choose to save a result there from the share sheet. It does not request notifications, location, contacts or microphone access.
 
-**Recipe Sizer**, from version 3.0, does not request tracking.
+**Recipe Sizer** requests tracking, in order to show ads. From version 3.0, it does so before it shows the first ad.
 
 **TrueSheet:** none for your photo library. You choose images with Apple's photo picker, from Files, or by dragging them in, and the app receives only the ones you choose. TrueSheet does not use the camera, notifications, location, contacts, microphone or tracking.
 
