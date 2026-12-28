@@ -3,7 +3,7 @@ layout: default
 ---
 
 # Terms & Conditions
-**Last updated 12/27/2026**  
+**Last updated 12/28/2026**  
 
 The following document outlines the pineappslab's apps and sites Terms of Use. Before using these products, you must read, understand and agree to these terms. Please read the document carefully, and also review our [Privacy Policy](privacy.md).
 
@@ -153,6 +153,24 @@ YOUR BREACH OF ANY OBLIGATION, REPRESENTATION OR WARRANTY IN THIS AGREEMENT.
 
 ## 14. Modifications to this Agreement
 From time to time in our sole discretion pineappslab may modify the terms of this Agreement by posting the modifications on the Site. You will be bound by the modified terms after the modified terms have been emailed to you or have been posted on the Site for 30 days.
+
+
+## 15. Purchases in Recipe Sizer
+This section applies to Recipe Sizer from version 3.0. Earlier versions offer no purchases.
+
++ **Free version.** You can save 3 recipes. If you already had more, you keep them all. To create another one, you can choose to watch a rewarded ad or make one of the purchases below.
+
++ **Unlimited recipes.** You can unlock them with a yearly subscription or with a one-time purchase. The app shows you the price in your currency before you buy.
+
++ **Payment.** Apple processes the payment and charges it to your Apple Account when you confirm the purchase.
+
++ **Renewal and cancellation.** The subscription renews automatically every year unless you cancel it at least 24 hours before the end of the current period. You can manage or cancel it at any time in your Apple Account settings. If you cancel, it stays active until the end of the period you have paid for. The one-time purchase does not renew.
+
++ **Changing to the one-time purchase.** If you have a subscription and buy the one-time purchase, the subscription is not cancelled automatically: you need to cancel it in your Apple Account settings.
+
++ **Family Sharing.** Neither purchase can be shared through Apple's Family Sharing.
+
++ **Refunds.** Apple handles refund requests, at [reportaproblem.apple.com](https://reportaproblem.apple.com). Nothing in this section limits the rights you have as a consumer under the law.
 
 
 # Contact
